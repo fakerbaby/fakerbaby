@@ -7,7 +7,7 @@ LLM Post-Training Research Scientist at **Beipo · Qijizhifeng (NeoLab · Fronti
 - High-signal trajectory data & Data-Centric post-training (`pass@k > 0`)
 - **AI4Science**: Analog IC netlist generation with SPICE / EDA sign-off verifiers
 - **General Agents**: Long-horizon multimodal agents, CUA & model merging
-- RLHF / RLVF, reward modeling & anti-reward-hacking (GRPO / PPO)
+- RLVF, reward modeling & anti-reward-hacking (GRPO / PPO)
 
 ## Shipped Models & Open-Source Releases
 
