@@ -5,7 +5,7 @@ LLM Post-Training Research Scientist at **Beipo · Qijizhifeng (NeoLab · Fronti
 ## Research Focus
 
 - High-signal trajectory data & Data-Centric post-training
-- **AI4Science**: Analog IC netlist generation with SPICE / EDA sign-off verifiers
+- **AI4Science**: End-to-end Analog IC (front-end to back-end) RL & pre-/post-layout SPICE/EDA optimization
 - **General Agents**: Long-horizon multimodal agents, CUA & model merging
 - RLVF, reward modeling & anti-reward-hacking (GRPO / PPO)
 
