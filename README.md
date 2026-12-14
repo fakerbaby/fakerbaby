@@ -1,6 +1,6 @@
 # Wei Shen | 沈蔚
 
-LLM Post-Training Research Scientist at **Beipo · Qijizhifeng (NeoLab)**, focused on **General Agents**, **Data-Centric Post-Training**, and **AI4Science (Analog IC)**. Previously at **Skywork AI**, **Baichuan Inc.**, and **ByteDance Seed / AI Lab**; M.S. in CS from **Fudan NLP**.
+LLM Post-Training Research Scientist at **Beipo · Qijizhifeng (NeoLab · Frontier AI Lab)**, focused on **General Agents**, **Data-Centric Post-Training**, and **AI4Science (Analog IC)**. Previously at **Skywork AI**, **Baichuan Inc.**, and **ByteDance Seed / AI Lab**; M.S. in CS from **Fudan NLP**.
 
 ## Research Focus
 
